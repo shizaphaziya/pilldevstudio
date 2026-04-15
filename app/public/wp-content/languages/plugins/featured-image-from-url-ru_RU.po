@@ -1,0 +1,1738 @@
+# Translation of Plugins - Featured Image from URL (FIFU) - Stable (latest release) in Russian
+# This file is distributed under the same license as the Plugins - Featured Image from URL (FIFU) - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-05-17 13:48:33+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: ru\n"
+"Project-Id-Version: Plugins - Featured Image from URL (FIFU) - Stable (latest release)\n"
+
+#: admin/strings.php:129 admin/strings.php:2029
+msgid "Name"
+msgstr "Имя"
+
+#: admin/strings.php:2026
+msgid "Variations"
+msgstr "Варианты"
+
+#: admin/strings.php:1469
+msgid "background video"
+msgstr "фоновое видео"
+
+#: admin/strings.php:1461
+msgid "Start videos without audio."
+msgstr "Запускать видео без звука."
+
+#: admin/strings.php:1456
+msgid "Looping video playback."
+msgstr "Повторное воспроизведение видео."
+
+#: admin/strings.php:217
+msgid "YouTube"
+msgstr "YouTube"
+
+#: admin/strings.php:214
+msgid "Vimeo"
+msgstr "Vimeo"
+
+#: admin/strings.php:199
+msgid "Available for"
+msgstr "Доступно для"
+
+#: admin/strings.php:2117
+msgid "You should also set a featured image. It will be used as the video thumbnail."
+msgstr "Также следует установить изображение как избранное. Оно будет использоваться в качестве миниатюры видео."
+
+#: admin/strings.php:2099
+msgid "Loads a list of images from Unsplash. Choose the image that is most suitable. The filters configured in 'FIFU Settings → Automatic → Auto set featured image from Unsplash using tags' works here."
+msgstr "Загружает список изображений из Unsplash. Выберите наиболее подходящее изображение. Здесь работают фильтры, настроенные в 'Настройки FIFU → Автоматически → Автоматически устанавливать изображение из Unsplash с использованием тегов'."
+
+#: admin/strings.php:1488
+msgid "move to left"
+msgstr "переместить влево"
+
+#: admin/strings.php:1485
+msgid "watch later and queue buttons"
+msgstr "кнопки 'Посмотреть позже' и 'В очереди'"
+
+#: admin/strings.php:1410
+msgid "When using import plugins, add the URL of the thumbnail after the video URL, separated by a backslash. For example: 'video_url\\image_url'."
+msgstr "При использовании плагинов импорта добавьте URL-адрес миниатюры после URL-адреса видео, разделив их обратным слешем. Например: 'video_url\\image_url'."
+
+#: admin/strings.php:911
+msgid "Portrait"
+msgstr "Портрет"
+
+#: admin/strings.php:908
+msgid "Landscape"
+msgstr "Ландшафт"
+
+#: admin/strings.php:731
+msgid "Wide"
+msgstr "Широкий"
+
+#: admin/strings.php:728
+msgid "Tall"
+msgstr "Высокий"
+
+#: admin/strings.php:725
+msgid "Square"
+msgstr "Квадратный"
+
+#: admin/strings.php:722 admin/strings.php:905 admin/strings.php:1029
+msgid "All"
+msgstr "Все"
+
+#: admin/strings.php:185
+msgid "elsewhere"
+msgstr "в другом месте"
+
+#: admin/strings.php:2102
+msgid "Loads a list of images from a search engine based on the post's title. Choose the most suitable image. The filters configured in 'FIFU Settings → Automatic → Auto set featured image using post title and search engine' works here."
+msgstr "Загружает список изображений из поисковой системы на основе заголовка записи. Выберите наиболее подходящее изображение. Здесь работают фильтры, настроенные в 'Настройки FIFU → Автоматически → Автоматически устанавливать изображение с использованием заголовка записи и поисковой системы'."
+
+#: admin/strings.php:2096
+msgid "Loads the corresponding image. You should use an absolute URL, which means including the protocol (http/https) and the domain."
+msgstr "Загружает соответствующее изображение. Вы должны использовать абсолютный URL, включая протокол (http/https) и доменное имя."
+
+#: admin/strings.php:2087
+msgid "Empty"
+msgstr "Пусто"
+
+#: admin/strings.php:1472
+msgid "on single post types only"
+msgstr "только для отдельных типов записей"
+
+#: admin/strings.php:2387
+msgid "Site"
+msgstr "Сайт"
+
+#: admin/strings.php:2390
+msgid "Enter your email"
+msgstr "Введите свой email"
+
+#: admin/strings.php:758 admin/strings.php:2422
+msgid "Post ID"
+msgstr "ID записи"
+
+#: admin/strings.php:2437
+msgid "Date"
+msgstr "Дата"
+
+#: admin/strings.php:2405
+msgid "Please enter your email"
+msgstr "Укажите Ваш E-mail"
+
+#: admin/strings.php:2379
+msgid "To select multiple non-adjacent images, click the first image, press the <b>CTRL</b> key, and click each desired image."
+msgstr "Чтобы выбрать несколько несмежных изображений, щелкните первое изображение, удерживайте клавишу <b>CTRL</b> и щелкните каждое желаемое изображение."
+
+#: admin/strings.php:2376
+msgid "To select multiple images adjacent to each other, click the first image, press <b>SHIFT</b> and click the last image."
+msgstr "Чтобы выбрать несколько изображений, расположенных рядом друг с другом, щелкните первое изображение, удерживайте клавишу <b>SHIFT</b> и щелкните последнее изображение."
+
+#: admin/strings.php:2283
+msgid "Protecting your website's content, including text and image URLs, from unauthorized access and extraction by bots can be a challenging task. Once this data is obtained, it can be replicated elsewhere, diverting the rightful visitors to other platforms. Fortunately, FIFU Cloud offers a solution with hotlink protection. This feature restricts other websites (excluding social media platforms) from displaying your images. While it may not completely solve the problem, it significantly hinders the unauthorized usage of your content, as posts with blocked images are less appealing to those attempting to extract information."
+msgstr "Защита контента вашего веб-сайта, включая текст и URL-адреса изображений, от несанкционированного доступа и извлечения ботами может быть сложной задачей. Как только эти данные получены, их можно воспроизвести в другом месте, отводя правомерных посетителей на другие платформы. К счастью, FIFU Cloud предлагает решение с защитой от горячих ссылок. Эта функция ограничивает другие веб-сайты (за исключением социальных платформ) в отображении ваших изображений. Хотя это может не полностью решить проблему, она существенно затруднит несанкционированное использование вашего контента, так как записи с заблокированными изображениями менее привлекательны для тех, кто пытается извлечь информацию."
+
+#: admin/strings.php:2277
+msgid "Similar cloud services often charge based on the number of accesses to images or sell static plans where you pay for the allocated storage, even if it remains unused. However, FIFU Cloud takes a different approach. It only charges for the daily average of stored images over a 30-day period, excluding thumbnails from the billing. Let's consider an example: on the first day, you stored 1000 images; ten days later, you deleted all of them; and then, ten days after that, you added 1100 images, which were stored for ten days. Thus, the average usage over the 30-day period would be 700 images per day, and you will only be charged for that amount. If there are no changes in the next period, the average would be 1100, resulting in an increased cost. However, if you remove all the images in the subsequent period, there will be no charge incurred."
+msgstr "Подобные облачные сервисы часто взимают плату на основе числа обращений к изображениям или продают статические планы, при которых вы платите за выделенное хранилище, даже если оно остается неиспользованным. Однако FIFU Cloud идет другим путем. Он взимает плату только за среднесуточное количество сохраненных изображений за период в 30 дней, исключая миниатюры из выставления счетов. Рассмотрим пример: в первый день вы сохранили 1000 изображений; через десять дней вы удалили их все; а затем, через десять дней, вы добавили 1100 изображений, которые были сохранены в течение десяти дней. Таким образом, среднее использование за 30-дневный период составит 700 изображений в день, и вы будете оплачивать только эту сумму. Если в следующем периоде не происходит изменений, среднее значение составит 1100, что приведет к увеличению затрат. Однако, если вы удалите все изображения в последующем периоде, оплата не будет взиматься."
+
+#: admin/strings.php:2274
+msgid "Your website was not designed for image processing. However, when you save an image in the media library, the WordPress core, along with your theme and plugins, initiate multiple tasks to process the image locally. These tasks include conversions, duplications, rotations, resizing, cropping, compression, and more. Depending on the number of images, this process can take weeks, and eventually, the website needs to repeat the entire process again. This consumes significant storage, memory, and processing power, which can result in slow website performance for users. In contrast, FIFU Cloud eliminates the need to use your own computing resources. We process your images entirely on Google Cloud servers. By leveraging the power of the cloud, we can efficiently process and store thousands of images simultaneously within seconds."
+msgstr "Ваш веб-сайт не был создан для обработки изображений. Однако, когда вы сохраняете изображение в медиабиблиотеке, WordPress вместе с вашей темой и плагинами инициирует несколько задач для обработки изображения локально. Эти задачи включают в себя конвертацию, дублирование, повороты, изменение размера, обрезку, сжатие и многое другое. В зависимости от количества изображений этот процесс может занять недели, и в конечном итоге веб-сайт должен будет повторить весь процесс снова. Это потребляет большое количество хранилища, памяти и вычислительных ресурсов, что может привести к медленной производительности веб-сайта для пользователей. В отличие от этого, FIFU Cloud устраняет необходимость использования ваших собственных вычислительных ресурсов. Мы обрабатываем ваши изображения полностью на серверах Google Cloud. Используя мощь облака, мы можем эффективно обрабатывать и хранить тысячи изображений одновременно за считанные секунды."
+
+#: admin/strings.php:2268
+msgid "Image sources sometimes remove or change the URLs of their images, either due to internal restructuring or to prevent their embedding on other websites. This can cause significant problems for websites that had previously embedded these images, as they become lost and cannot be retrieved. However, FIFU Cloud offers a solution to this issue. It saves your embedded images in the cloud and provides stable URLs to access them. By replacing the existing URLs with FIFU Cloud URLs, you eliminate the problem. Additionally, if needed, you have the option to revert back to the original URLs."
+msgstr "Источники изображений иногда удаляют или изменяют URL-адреса своих изображений, либо из-за внутренней реструктуризации, либо для предотвращения их встраивания на других веб-сайтах. Это может вызвать серьезные проблемы для веб-сайтов, которые ранее встраивали эти изображения, поскольку они теряются и не могут быть восстановлены. Однако FIFU Cloud предлагает решение этой проблемы. Он сохраняет ваши встроенные изображения в облаке и предоставляет стабильные URL-адреса для их доступа. Заменив существующие URL-адреса на URL-адреса FIFU Cloud, вы устраняете проблему. Кроме того, при необходимости у вас есть возможность вернуться к исходным URL-адресам."
+
+#: admin/strings.php:2262
+msgid "Smart cropping"
+msgstr "Интеллектуальное кадрирование"
+
+#: admin/strings.php:2247
+msgid "FIFU Cloud is a cloud-based service that securely stores your images within the robust infrastructure of Google Cloud. Not only does FIFU Cloud ensure image preservation, but it also optimizes and rapidly delivers them through Google's global Edge Network. Additionally, FIFU Cloud automatically generates thumbnails for each image and serves them in the efficient webp format, enhancing the overall performance of your website."
+msgstr "FIFU Cloud - это облачный сервис, обеспечивающий надежное хранение изображений в надежной инфраструктуре Google Cloud. FIFU Cloud не только обеспечивает сохранность изображений, но и оптимизирует и быстро доставляет их через глобальную пограничную сеть Google. Кроме того, FIFU Cloud автоматически генерирует миниатюры для каждого изображения и предоставляет их в эффективном формате webp, что повышает общую производительность вашего сайта."
+
+#: admin/strings.php:2236
+msgid "featured media"
+msgstr "рекомендуемое медиа"
+
+#: admin/strings.php:2137
+msgid "Payment and billing information"
+msgstr "Информация о платеже и выставлении счетов"
+
+#: admin/strings.php:2040
+msgid "Set featured video with URL"
+msgstr "Установить рекомендуемое видео по URL-адресу"
+
+#: admin/strings.php:1822
+msgid "Please wait..."
+msgstr "Пожалуйста, подождите..."
+
+#: admin/strings.php:1726
+msgid "Set frame as thumbnail"
+msgstr "Установить кадр как миниатюру"
+
+#: admin/strings.php:2037
+msgid "Set featured image with URL"
+msgstr "Установить изображение записи по URL-адресу"
+
+#: admin/strings.php:1595
+msgid "Importing variable products"
+msgstr "Импорт вариативных товаров"
+
+#: admin/strings.php:1536
+msgid "Use FIFU with the import tool from WooCommerce."
+msgstr "Используйте FIFU с инструментом импорта от WooCommerce."
+
+#: admin/strings.php:1466
+msgid "Start videos in the background, meaning autoplay with no controls and no sound."
+msgstr "Запускать видео в фоновом режиме, то есть автоматически, без элементов управления и без звука."
+
+#: admin/strings.php:1429
+msgid "Add a play button to the video thumbnail. When clicking on the button, the video will start (in inline or lightbox mode)."
+msgstr "Добавьте кнопку воспроизведения на миниатюру видео. При щелчке по кнопке видео начнет воспроизводиться (встроенный режим или режим lightbox)."
+
+#: admin/strings.php:1351
+msgid "Previous button"
+msgstr "Предыдущая кнопка"
+
+#: admin/strings.php:1324
+msgid "Start autoplay automatically"
+msgstr "Автоматический запуск автовоспроизведения"
+
+#: admin/strings.php:1321
+msgid "Show previous/next buttons"
+msgstr "Показать кнопки \"предыдущий/следующий\""
+
+#: admin/strings.php:1224 admin/strings.php:1245
+msgid "WordPress post"
+msgstr "Запись WordPress"
+
+#: admin/strings.php:985
+msgid "Filter by post format"
+msgstr "Фильтр по формату записей"
+
+#: admin/strings.php:896
+msgid "Set images from Unsplash as featured images automatically. The plugin checks every minute for post types without featured images and performs searches on Unsplash based on the tags to retrieve the image URLs."
+msgstr "Автоматически устанавливайте изображения из Unsplash в качестве рекомендуемых. Плагин каждую минуту проверяет типы записей без рекомендуемых изображений и выполняет поиск на Unsplash на основе тегов для получения URL-адресов изображений."
+
+#: admin/strings.php:719
+msgid "Limit the search to one or more specific sites."
+msgstr "Ограничьте поиск одним или несколькими конкретными сайтами."
+
+#: admin/strings.php:710
+msgid "List of prohibited strings in the image URL:"
+msgstr "Список запрещенных строк в URL-адресе изображения:"
+
+#: admin/strings.php:669
+msgid "Only save images from specific domains."
+msgstr "Сохранять изображения только с определенных доменов."
+
+#: admin/strings.php:657
+msgid "Proxies are utilized to bypass IP bans that can occur when your site downloads a large number of images from the same host. However, using proxies has certain disadvantages. A proxy can impose limitations on the number of requests, and its IP address may also get banned. In such cases, the plugin will attempt to find alternative proxies until it discovers a functional one. Consequently, the use of proxies can potentially slow down the process, unless you have access to a private proxy. By default, FIFU plugin incorporates a list of public proxies that are updated every 30 minutes. The plugin also caches the proxies that are working correctly with your image URLs."
+msgstr "Прокси используются для обхода блокировок IP, которые могут возникнуть, когда ваш сайт загружает большое количество изображений с одного и того же хоста. Однако использование прокси имеет определенные недостатки. Прокси могут ограничивать количество запросов, и их IP-адрес также может быть заблокирован. В таких случаях плагин попытается найти альтернативные прокси, пока он не найдет рабочий. В результате использование прокси может потенциально замедлить процесс, если у вас нет доступа к частным прокси-серверам. По умолчанию плагин FIFU включает в себя список публичных прокси, который обновляется каждые 30 минут. Плагин также кеширует прокси, которые правильно работают с вашими URL-адресами изображений."
+
+#: admin/strings.php:631
+msgid "Reset FIFU settings to the default values."
+msgstr "Сбросить настройки FIFU к значениям по умолчанию."
+
+#: admin/strings.php:108
+msgid "PRO"
+msgstr "ПРО"
+
+#: admin/strings.php:300 admin/strings.php:2549
+msgid "Technical support"
+msgstr "Техническая поддержка"
+
+#: admin/strings.php:70
+msgid "Note"
+msgstr "Примечание"
+
+#: admin/strings.php:473
+msgid "Broken image icon"
+msgstr "Значок сломанного изображения"
+
+#: admin/strings.php:417
+msgid "Playback Loop"
+msgstr "Цикличное воспроизведение"
+
+#: admin/strings.php:411
+msgid "Autoplay on Mouseover"
+msgstr "Автовоспроизведение при наведении мыши"
+
+#: admin/strings.php:194
+msgid "on mobile phone"
+msgstr "на мобильном телефоне"
+
+#: admin/strings.php:1758
+msgid "Use screenshot"
+msgstr "Использовать скриншот"
+
+#: admin/strings.php:514
+msgid "1. Right-click on me now"
+msgstr "1. Щелкните правой кнопкой мыши на мне сейчас"
+
+#: admin/strings.php:856
+msgid "If the GIF \"Generating Preview\" appears, ignore it. It means the screenshot was not found in the cache but is being generated on the server. You can save the post and exit the editor. The screenshot will be ready in a few seconds. Refresh the page."
+msgstr "Если появляется GIF-изображение \"Генерация превью\", проигнорируйте его. Это означает, что скриншот не найден в кэше, но генерируется на сервере. Вы можете сохранить запись и выйти из редактора. Скриншот будет готов через несколько секунд. Обновите страницу."
+
+#: admin/strings.php:47
+msgid "Copy to clipboard"
+msgstr "Копировать в буфер обмена"
+
+#: admin/strings.php:111
+msgid "yes"
+msgstr "да"
+
+#: admin/strings.php:117
+msgid "Local"
+msgstr "Локальный"
+
+#: admin/strings.php:1796
+msgid "Audio URL"
+msgstr "URL аудиофайла"
+
+#: admin/strings.php:2114
+msgid "Loading..."
+msgstr "Загрузка…"
+
+#: admin/strings.php:2191
+msgid "No data available"
+msgstr "Нет доступных данных"
+
+#: admin/strings.php:2194
+msgid "select all"
+msgstr "выбрать все"
+
+#: admin/strings.php:2206
+msgid "delete"
+msgstr "удалить"
+
+#: admin/strings.php:2209
+msgid "upload"
+msgstr "загрузка"
+
+#: admin/strings.php:2218
+msgid "Cancel"
+msgstr "Отмена"
+
+#: admin/strings.php:2221
+msgid "Yes"
+msgstr "Да"
+
+#: admin/strings.php:2230
+msgid "slider"
+msgstr "слайдер"
+
+#: admin/strings.php:2233
+msgid "gallery"
+msgstr "галерея"
+
+#: admin/strings.php:2416
+msgid "Post title"
+msgstr "Заголовок записи"
+
+#: admin/strings.php:2419
+msgid "Post date"
+msgstr "Дата записи"
+
+#: admin/strings.php:2428
+msgid "Upload date"
+msgstr "Дата загрузки"
+
+#: admin/strings.php:2434
+msgid "Gallery images"
+msgstr "Изображения галереи"
+
+#: admin/strings.php:2591 admin/strings.php:2628
+msgid "Featured Image"
+msgstr "Обложка записи"
+
+#: admin/strings.php:2685
+msgid "Queue"
+msgstr "Очередь"
+
+#: admin/strings.php:1964
+msgid "Columns"
+msgstr "Столбцы"
+
+#: admin/strings.php:2224
+msgid "No"
+msgstr "Нет"
+
+#: admin/strings.php:1961
+msgid "Rows"
+msgstr "Строки"
+
+#: admin/strings.php:114
+msgid "no"
+msgstr "нет"
+
+#: admin/strings.php:2212
+msgid "link"
+msgstr "ссылка"
+
+#: admin/strings.php:2227
+msgid "category"
+msgstr "категория"
+
+#: admin/strings.php:2682
+msgid "Watch later"
+msgstr "Посмотреть позже"
+
+#: admin/strings.php:2659
+msgid "try again later"
+msgstr "попробуйте снова позже"
+
+#: admin/strings.php:2625
+msgid "Field Add-on"
+msgstr "Дополнительное поле"
+
+#: admin/strings.php:2612
+msgid "Requires FIFU PRO"
+msgstr "Требуется FIFU PRO"
+
+#: admin/strings.php:2555
+msgid "Are you enjoying FIFU? Please give it a 5-star rating!"
+msgstr "Наслаждаетесь ли вы FIFU? Пожалуйста, поставьте ему 5-звездочный рейтинг!"
+
+#: admin/strings.php:2472
+msgid "The selected images will be permanently removed from FIFU Cloud and cannot be recovered. Are you sure?"
+msgstr "Выбранные изображения будут окончательно удалены из облака FIFU и не могут быть восстановлены. Вы уверены?"
+
+#: admin/strings.php:2469
+msgid "Remove selected image(s)"
+msgstr "Удалить выбранные изображения"
+
+#: admin/strings.php:2464
+msgid "All the images you uploaded to FIFU Cloud will be deleted. Are you sure?"
+msgstr "Все изображения, которые вы загрузили в FIFU Cloud, будут удалены. Вы уверены?"
+
+#: admin/strings.php:2458 admin/strings.php:2461
+msgid "Close account"
+msgstr "Закрыть учётную запись"
+
+#: admin/strings.php:2440
+msgid "Number of images"
+msgstr "Количество изображений"
+
+#: admin/strings.php:2425
+msgid "Image location"
+msgstr "Расположение изображения"
+
+#: admin/strings.php:2400
+msgid "Reset credentials"
+msgstr "Сбросить учетные данные"
+
+#: admin/strings.php:2203
+msgid "1,000 rows limit"
+msgstr "Лимит в 1,000 строк"
+
+#: admin/strings.php:2200
+msgid "load more"
+msgstr "загрузить больше"
+
+#: admin/strings.php:2197
+msgid "select none"
+msgstr "нечего выбирать"
+
+#: admin/strings.php:2188
+msgid "No posts available"
+msgstr "Нет доступных записей"
+
+#: admin/strings.php:2185
+msgid "No images available"
+msgstr "Нет доступных изображений"
+
+#: admin/strings.php:1969
+msgid "Product gallery settings"
+msgstr "Настройки галереи товаров"
+
+#: admin/strings.php:1808
+msgid "Embed code"
+msgstr "Код встраивания"
+
+#: admin/strings.php:1799
+msgid "Web page URL"
+msgstr "URL веб-страницы"
+
+#: admin/strings.php:1793
+msgid "Forwarding URL"
+msgstr "URL переадресации"
+
+#: admin/strings.php:25 admin/strings.php:2552
+msgid "Upgrade to <b>PRO</b>"
+msgstr "Обновить до <b>PRO</b>"
+
+#: admin/strings.php:2111
+msgid "Loading more..."
+msgstr "Загружается еще..."
+
+#: admin/strings.php:497
+msgid "Notify WP Automatic (or WPeMatico) support that image URLs are not sent to FIFU. Alternatively, use our PRO version to obtain images using page addresses or post titles."
+msgstr "Сообщите поддержке WP Automatic (или WPeMatico), что URL-адреса изображений не отправляются в FIFU. В противном случае используйте нашу PRO-версию для получения изображений, используя адреса страниц или заголовки записей."
+
+#: admin/strings.php:494
+msgid "Images saved in the media library"
+msgstr "Изображения сохранены в медиатеке"
+
+#: admin/strings.php:1413
+msgid "Start at"
+msgstr "Начать с"
+
+#: admin/strings.php:390
+msgid "bbPress and BuddyBoss Platform"
+msgstr "bbPress и BuddyBoss Platform"
+
+#: admin/strings.php:979
+msgid "Hide"
+msgstr "Скрыть"
+
+#: admin/strings.php:1586
+msgid "Importing..."
+msgstr "Импорт..."
+
+#: admin/strings.php:168 admin/strings.php:2059
+msgid "Save"
+msgstr "Экономить"
+
+#: admin/strings.php:2062
+msgid "Clear"
+msgstr "Очистить"
+
+#: admin/strings.php:623
+msgid "Action"
+msgstr "Действие"
+
+#: admin/strings.php:626
+msgid "Command example"
+msgstr "Пример команды"
+
+#: admin/strings.php:599
+msgid "Create a post"
+msgstr "Создать запись"
+
+#: admin/strings.php:593 admin/strings.php:1203
+msgid "FIFU custom fields"
+msgstr "Пользовательские поля FIFU"
+
+#: admin/strings.php:590
+msgid "FIFU commands"
+msgstr "Команды FIFU"
+
+#: admin/strings.php:570
+msgid "Product video"
+msgstr "Видеоролик о товаре"
+
+#: admin/strings.php:1875
+msgid "Custom popup"
+msgstr "Пользовательское всплывающее окно"
+
+#: admin/strings.php:351
+msgid "Custom Popup"
+msgstr "Пользовательское всплывающее окно"
+
+#: admin/strings.php:1482
+msgid "Adds the Watch Later and Queue buttons."
+msgstr "Добавляет кнопки \"Посмотреть позже\" и \"В очередь\"."
+
+#: admin/strings.php:429
+msgid "Watch Later"
+msgstr "Посмотреть позже"
+
+#: admin/strings.php:1531
+msgid "Add product images to order emails."
+msgstr "Добавление изображений товаров в электронные письма с заказами."
+
+#: admin/strings.php:438
+msgid "Add image to order email"
+msgstr "Добавить изображение в письмо с заказом"
+
+#: admin/strings.php:1362
+msgid "Quick buy"
+msgstr "Быстрая покупка"
+
+#: admin/strings.php:453
+msgid "Quick Buy"
+msgstr "Быстрая покупка"
+
+#: admin/strings.php:2323
+msgid "Automatic upload"
+msgstr "Автоматическая загрузка"
+
+#: admin/strings.php:1058
+msgid "If you are setting the image URLs in a non-standard way, the images may not be displayed to visitors because additional metadata is required. Here, you can schedule an event to run every minute and check for image URLs without metadata and generate it."
+msgstr "Если вы устанавливаете URL изображений нестандартным способом, изображения могут не отображаться посетителям, потому что требуются дополнительные метаданные. Здесь вы можете запланировать событие, которое будет выполняться каждую минуту и проверять URL изображений без метаданных и генерировать их."
+
+#: admin/strings.php:1628 admin/strings.php:1883
+msgid "Images"
+msgstr "Изображения"
+
+#: admin/strings.php:1634
+msgid "Custom Fields"
+msgstr "Произвольные поля"
+
+#: admin/strings.php:2492
+msgid "Deactivate"
+msgstr "Деактивировать"
+
+#: admin/strings.php:2522
+msgid "Others..."
+msgstr "Другое..."
+
+#: admin/strings.php:2519
+msgid "I didn't understand how it works..."
+msgstr "Я не понял, как это работает..."
+
+#: admin/strings.php:2516
+msgid "I wish it worked with my local images..."
+msgstr "Я хотел бы, чтобы это работало с моими локальными изображениями..."
+
+#: admin/strings.php:2513
+msgid "Concerned about SEO, performance, or copyright..."
+msgstr "Беспокоитесь о SEO, производительности или авторском праве..."
+
+#: admin/strings.php:2510
+msgid "Works well, but I would need a new or PRO feature..."
+msgstr "Хорошо работает, но мне нужна новая или PRO-функция..."
+
+#: admin/strings.php:2507
+msgid "Doesn't work with a specific theme, plugin, or URL..."
+msgstr "Не работает с определенной темой, плагином или URL-адресом..."
+
+#: admin/strings.php:2501
+msgid "Why are you deactivating FIFU?"
+msgstr "Почему вы деактивируете FIFU?"
+
+#: admin/strings.php:2498
+msgid "If it's a temporary deactivation"
+msgstr "Если это временная деактивация"
+
+#: admin/strings.php:2495
+msgid "If you don't intend to use FIFU again"
+msgstr "Если вы не собираетесь больше использовать FIFU"
+
+#: admin/strings.php:2489
+msgid "Clear metadata and deactivate"
+msgstr "Очистить метаданные и деактивировать"
+
+#: admin/strings.php:1646
+msgid "Do NOT add FIFU custom fields"
+msgstr "НЕ добавлять пользовательские поля FIFU"
+
+#: admin/strings.php:1643
+msgid "Do NOT add filenames or URLs. Keep the text fields EMPTY"
+msgstr "НЕ добавляйте имена файлов или URL-адреса. Оставьте текстовые поля ПУСТЫМИ"
+
+#: admin/strings.php:1640
+msgid "URLs in different columns"
+msgstr "URL-адреса в разных столбцах"
+
+#: admin/strings.php:1637
+msgid "List of URLs delimited by comma"
+msgstr "Список URL, разделенных запятой"
+
+#: admin/strings.php:1631
+msgid "FIFU Add-On"
+msgstr "Дополнение FIFU"
+
+#: admin/strings.php:1625
+msgid "How to configure the FIFU Add-On"
+msgstr "Как настроить дополнение FIFU"
+
+#: admin/strings.php:1622
+msgid "How NOT to configure WP All Import"
+msgstr "Как НЕ нужно настраивать WP All Import"
+
+#: admin/strings.php:1610
+msgid "For"
+msgstr "Для"
+
+#: admin/strings.php:1298
+msgid "Displays the product gallery"
+msgstr "Отображение галереи товаров"
+
+#: admin/strings.php:1295
+msgid "Displays the featured slider"
+msgstr "Отображение тематического слайдера"
+
+#: admin/strings.php:1289
+msgid "Required parameters"
+msgstr "Необходимые настройки"
+
+#: admin/strings.php:1274
+msgid "Display media"
+msgstr "Отображать медиа"
+
+#: admin/strings.php:1304
+msgid "Input field for featured image URL"
+msgstr "Поле ввода для URL изображения записи"
+
+#: admin/strings.php:1292
+msgid "Displays the featured image/video"
+msgstr "Отображение изображения записи/видеоролика"
+
+#: admin/strings.php:1380
+msgid "Custom field name (optional)"
+msgstr "Имя пользовательского поля (необязательно)"
+
+#: admin/strings.php:1368
+msgid "Disclaimer"
+msgstr "Отказ от ответственности"
+
+#: admin/strings.php:1365
+msgid "Text button"
+msgstr "Текст кнопки"
+
+#: admin/strings.php:1401
+msgid "Video files"
+msgstr "Видеофайлы"
+
+#: admin/strings.php:1377
+msgid "Disclaimer (optional)"
+msgstr "Отказ от ответственности (необязательно)"
+
+#: admin/strings.php:1374
+msgid "Buy now (optional)"
+msgstr "Купить сейчас (необязательно)"
+
+#: admin/strings.php:1477
+msgid "The Privacy Enhanced Mode of the YouTube embedded player prevents views of embedded YouTube content from affecting the viewer's browsing experience on YouTube."
+msgstr "Режим улучшенной конфиденциальности встроенного плеера YouTube предотвращает влияние просмотров встроенного содержимого YouTube на пользовательский опыт просмотра на YouTube."
+
+#: admin/strings.php:372
+msgid "Featured Audio"
+msgstr "Сопутствующее аудио"
+
+#: admin/strings.php:1339
+msgid "Load slider on singular post types only"
+msgstr "Загружать слайдер только на страницах отдельных записей"
+
+#: admin/strings.php:426
+msgid "Privacy Enhanced Mode"
+msgstr "Режим улучшенной конфиденциальности"
+
+#: admin/strings.php:1869
+msgid "Featured audio"
+msgstr "Избранный аудиофайл"
+
+#: admin/strings.php:2646
+msgid "The CSS Class names to be added to the field input."
+msgstr "Имена классов CSS, которые будут добавлены к вводимому полю."
+
+#: admin/strings.php:2643 admin/strings.php:2649
+msgid "Input CSS Classes"
+msgstr "Входные CSS-классы"
+
+#: admin/strings.php:1687
+msgid "FIFU Cloud can work as an alternative to the WordPress media library. Both store images, but FIFU Cloud processes them in the cloud, while the WordPress core consumes a lot of your website's resources. Additionally, FIFU Cloud is able to process and store thousands of images simultaneously in a few seconds, while the media library works with one image at a time."
+msgstr "FIFU Cloud может работать в качестве альтернативы медиатеке WordPress. Оба хранят изображения, но FIFU Cloud обрабатывает их в облаке, в то время как ядро WordPress потребляет много ресурсов вашего веб-сайта. Кроме того, FIFU Cloud способен обрабатывать и хранить тысячи изображений одновременно за несколько секунд, в то время как медиабиблиотека работает только с одним изображением за раз."
+
+#: admin/strings.php:1684
+msgid "FIFU Cloud improves the security of your images by offering hotlink protection. With this feature, even if a bot or someone else obtains image URLs from the source code of your website, they won't be able to embed them on other websites. Instead, an error message is displayed instead of the images."
+msgstr "FIFU Cloud повышает безопасность изображений, предлагая защиту от \"горячих ссылок\". Благодаря этой функции, даже если бот или кто-то другой получит URL-адреса изображений из исходного кода вашего сайта, он не сможет вставить их на другие сайты. Вместо изображений будет отображаться сообщение об ошибке."
+
+#: admin/strings.php:1681
+msgid "FIFU Cloud can also serve optimized thumbnails from a global CDN, providing image storage (not just cache), support for any image source, technical support, smart cropping, hotlink protection, and more."
+msgstr "FIFU Cloud может также предоставлять оптимизированные эскизы из глобальной CDN, обеспечивая хранение изображений (а не только кэш), поддержку любых источников изображений, техническую поддержку, интеллектуальное кадрирование, защиту от горячих ссылок и многое другое."
+
+#: admin/strings.php:1512
+msgid "Videos before images"
+msgstr "Видео перед изображениями"
+
+#: admin/strings.php:191
+msgid "on desktop"
+msgstr "на рабочем столе"
+
+#: admin/strings.php:666
+msgid "192.168.0.1:80, 127.0.0.1:8080, username:password@172.16.0.0:443"
+msgstr "192.168.0.1:80, 127.0.0.1:8080, username:password@172.16.0.0:443"
+
+#: admin/strings.php:1342
+msgid "Vertical mode"
+msgstr "Вертикальный режим"
+
+#: admin/strings.php:582
+msgid "Product category video"
+msgstr "Видеоролик о категории товара"
+
+#: admin/strings.php:579
+msgid "Product category image"
+msgstr "Изображение категории товара"
+
+#: admin/strings.php:188
+msgid "on single post types"
+msgstr "на отдельных типах записей"
+
+#: admin/strings.php:408
+msgid "Video Controls"
+msgstr "Видеоконтроль"
+
+#: admin/strings.php:2034
+msgid "Quick edit"
+msgstr "Быстрое редактирование"
+
+#: admin/strings.php:1442
+msgid "You can disable video controls here."
+msgstr "Вы можете отключить элементы управления видео здесь."
+
+#: admin/strings.php:2134 admin/strings.php:2265
+msgid "Hotlink protection"
+msgstr "Защита от хотлинков"
+
+#: admin/strings.php:2131 admin/strings.php:2169
+msgid "Account"
+msgstr "Аккаунт"
+
+#: admin/strings.php:1872
+msgid "Page redirection"
+msgstr "Перенаправление страницы"
+
+#: admin/strings.php:354
+msgid "Page Redirection"
+msgstr "Перенаправление страницы"
+
+#: admin/strings.php:2373
+msgid "Non-adjacent"
+msgstr "Не смежные"
+
+#: admin/strings.php:2370
+msgid "Adjacent"
+msgstr "Смежные"
+
+#: admin/strings.php:2367
+msgid "Multiple image selection"
+msgstr "Выбор нескольких изображений"
+
+#: admin/strings.php:2356
+msgid "End date"
+msgstr "Конечная дата"
+
+#: admin/strings.php:2353
+msgid "Start date"
+msgstr "Начальная дата"
+
+#: admin/strings.php:2362
+msgid "Current cost"
+msgstr "Текущая стоимость"
+
+#: admin/strings.php:2359
+msgid "Daily average of stored images"
+msgstr "Среднесуточное количество сохраненных изображений"
+
+#: admin/strings.php:2350
+msgid "Current 30-day period"
+msgstr "Текущий 30-дневный период"
+
+#: admin/strings.php:2331
+msgid "When an image is deleted from the cloud, you are no longer charged from the next day."
+msgstr "Когда изображение удаляется из облака, плата за него перестает взиматься со следующего дня."
+
+#: admin/strings.php:2140
+msgid "Upload to Cloud"
+msgstr "Загрузить в облако"
+
+#: admin/strings.php:2157
+msgid "Upload"
+msgstr "Загрузить"
+
+#: admin/strings.php:2149
+msgid "Billing"
+msgstr "Платёж"
+
+#: admin/strings.php:2166
+msgid "Trash"
+msgstr "Корзина"
+
+#: admin/strings.php:2163
+msgid "Local images"
+msgstr "Локальные изображения"
+
+#: admin/strings.php:2146
+msgid "Link local image URLs to FIFU plugin"
+msgstr "Связать локальные URL-адреса изображений с плагином FIFU"
+
+#: admin/strings.php:2315
+msgid "Total price"
+msgstr "Общая стоимость"
+
+#: admin/strings.php:2312
+msgid "Price per image"
+msgstr "Цена за изображение"
+
+#: admin/strings.php:2309
+msgid "30-day average usage"
+msgstr "Среднемесячное использование за 30 дней"
+
+#: admin/strings.php:2306
+msgid "Quantity of images in FIFU Cloud"
+msgstr "Количество изображений в облаке FIFU"
+
+#: admin/strings.php:2303
+msgid "Number of days"
+msgstr "Количество дней"
+
+#: admin/strings.php:2300
+msgid "30-day period interval"
+msgstr "Интервал 30-дневного периода"
+
+#: admin/strings.php:2297
+msgid "Price calculation example"
+msgstr "Пример расчета стоимости"
+
+#: admin/strings.php:2288
+msgid "Quantity of images"
+msgstr "Количество изображений"
+
+#: admin/strings.php:2259
+msgid "Pay per stored image"
+msgstr "Оплата за сохраненное изображение"
+
+#: admin/strings.php:2256
+msgid "Images processed in the cloud"
+msgstr "Изображения, обработанные в облаке"
+
+#: admin/strings.php:2253
+msgid "Images load much faster"
+msgstr "Изображения загружаются намного быстрее"
+
+#: admin/strings.php:2250
+msgid "Never lose an image again"
+msgstr "Никогда больше не потеряйте изображения"
+
+#: admin/strings.php:16 admin/strings.php:295
+msgid "Cloud"
+msgstr "Облако"
+
+#: admin/strings.php:2154
+msgid "Welcome"
+msgstr "Добро пожаловать"
+
+#: admin/strings.php:2160 admin/strings.php:2215
+msgid "Delete"
+msgstr "Удалить"
+
+#: admin/strings.php:2408
+msgid "Sign up"
+msgstr "Зарегистрироваться"
+
+#: admin/strings.php:2128
+msgid "Pricing"
+msgstr "Ценообразование"
+
+#: admin/strings.php:2143
+msgid "Delete from Cloud"
+msgstr "Удалить из облака"
+
+#: admin/strings.php:222
+msgid "Chrome extension"
+msgstr "Расширение для Chrome"
+
+#: admin/strings.php:1509
+msgid "Adaptive height"
+msgstr "Адаптивная высота"
+
+#: admin/strings.php:357
+msgid "Auto set featured media from post content"
+msgstr "Автоматически устанавливать основные медиа-файлы из содержимого записи"
+
+#: admin/strings.php:663
+msgid "Private proxy"
+msgstr "Частный прокси-сервер"
+
+#: admin/strings.php:660
+msgid "use proxies to intermediate the traffic between your site and the image hosts"
+msgstr "используйте прокси-сервера для посредничества в трафике между вашим сайтом и хостингами изображений"
+
+#: admin/strings.php:648
+msgid "Main"
+msgstr "Основной"
+
+#: admin/strings.php:654
+msgid "Proxy"
+msgstr "Прокси-сервер"
+
+#: admin/strings.php:802 admin/strings.php:816 admin/strings.php:848
+#: admin/strings.php:865 admin/strings.php:885 admin/strings.php:1371
+msgid "Custom field"
+msgstr "Пользовательское поле"
+
+#: admin/strings.php:1941
+msgid "Works with \"Auto set featured media using web page address\""
+msgstr "Работает с функцией \"Автоматически устанавливать основные медиа-файлы, используя веб-адрес страницы\""
+
+#: admin/strings.php:1927
+msgid "Media finder (webpage URL)"
+msgstr "Поиск медиа-файлов (URL веб-страницы)"
+
+#: admin/strings.php:948
+msgid "After adding or removing a post type, you need to restart the feature by disabling and enabling the toggle below."
+msgstr "После добавления или удаления типа записи, вы должны перезапустить функцию, отключив и включив переключатель ниже."
+
+#: admin/strings.php:1866
+msgid "Media finder"
+msgstr "Поиск медиа-файлов"
+
+#: admin/strings.php:879
+msgid "look for embedded videos"
+msgstr "ищите встроенные видео"
+
+#: admin/strings.php:916
+msgid "Disable right-click on all images."
+msgstr "Отключить щелчок правой кнопкой мыши на всех изображениях."
+
+#: admin/strings.php:336
+msgid "Disable right-click"
+msgstr "Отключить щелчок правой кнопкой мыши"
+
+#: admin/strings.php:2054 admin/strings.php:2084
+msgid "Keywords"
+msgstr "Ключевые слова"
+
+#: admin/strings.php:1619 admin/strings.php:2081
+msgid "Examples"
+msgstr "Примеры"
+
+#: admin/strings.php:2090
+msgid "More"
+msgstr "Более"
+
+#: admin/strings.php:2043
+msgid "Search Unsplash images. Example: sun,sea"
+msgstr "Искать изображения на Unsplash. Пример: солнце,море"
+
+#: admin/strings.php:2014
+msgid "Image search"
+msgstr "Поиск изображений"
+
+#: admin/strings.php:330
+msgid "Auto set featured image from Unsplash using tags"
+msgstr "Автоматически устанавливать изображение записи из Unsplash, используя теги"
+
+#: admin/strings.php:695
+msgid "Post types"
+msgstr "Типы записи"
+
+#: admin/strings.php:141 admin/strings.php:1283 admin/strings.php:1613
+msgid "Description"
+msgstr "Описание"
+
+#: admin/strings.php:1980
+msgid "Product gallery"
+msgstr "Галерея товара"
+
+#: admin/strings.php:1994
+msgid "Displays the product gallery."
+msgstr "Отображение галереи товаров."
+
+#: admin/strings.php:1286
+msgid "Optional parameters"
+msgstr "Дополнительные настройки"
+
+#: admin/strings.php:1271
+msgid "Add FIFU elements anywhere with a shortcode."
+msgstr "Добавьте элементы FIFU в любое место с помощью шорткода."
+
+#: admin/strings.php:713
+msgid "This feature is pre-configured to work only with the post type \"post.\" You can include more post types below (separated by commas)."
+msgstr "Эта функция предварительно настроена для работы только с типом записей \"post\". Вы можете включить больше типов записей ниже (разделяйте запятыми)."
+
+#: admin/strings.php:384
+msgid "FIFU Shortcode"
+msgstr "Шорткод FIFU"
+
+#: admin/strings.php:1991
+msgid "Displays the images from the featured slider in a grid format."
+msgstr "Отображает изображения из основного слайдера в формате сетки."
+
+#: admin/strings.php:1974
+msgid "Featured media"
+msgstr "Основные медиа-файлы"
+
+#: admin/strings.php:1977
+msgid "Featured grid"
+msgstr "Сетка с избранным"
+
+#: admin/strings.php:1988
+msgid "Displays the featured image, video, or slider from the current post, page, or custom post type."
+msgstr "Отображает изображение записи, видео или слайдер из текущей записи, страницы или пользовательского типа записи."
+
+#: admin/strings.php:674
+msgid "Set featured images automatically. The plugin checks every minute for post types without featured images and performs web searches based on post titles to retrieve the image URLs (1 per minute)."
+msgstr "Устанавливай изображения записей автоматически. Плагин каждую минуту проверяет типы записей без изображений записей и выполняет веб-поиск по названиям записей, чтобы получить изображения URLs (1 в минуту)."
+
+#: admin/strings.php:1604
+msgid "XML"
+msgstr "XML"
+
+#: admin/strings.php:1616
+msgid "Import template"
+msgstr "Импортировать шаблон"
+
+#: admin/strings.php:1336
+msgid "Display images at the same height"
+msgstr "Отображать изображения с одинаковой высотой"
+
+#: admin/strings.php:327
+msgid "Auto set featured media using web page address"
+msgstr "Автоматически устанавливать основные медиа-файлы, используя веб-адрес страницы"
+
+#: admin/strings.php:324
+msgid "Auto set screenshot as featured image"
+msgstr "Автоматически устанавливать скриншот как изображение записи"
+
+#: admin/strings.php:447 admin/strings.php:1666
+msgid "Activation"
+msgstr "Активация"
+
+#: admin/strings.php:1672
+msgid "FIFU activation is based on the domain. Submitting your license key from the site example.com, [subdomain].example.com, or example.com/[anything] will activate the domain example.com. After that, you can use the same license key on the sites example.com, [subdomain].example.com, and example.com/[anything]. You can also use the same license key to activate a second domain for your test/development/stage site. If your domain has changed, please contact support."
+msgstr "Активация FIFU основана на домене. Отправка лицензионного ключа с сайта example.com, [subdomain].example.com или example.com/[anything] активирует домен example.com. После этого вы можете использовать тот же лицензионный ключ на сайтах example.com, [subdomain].example.com и example.com/[anything]. Вы также можете использовать тот же лицензионный ключ для активации второго домена для вашего тестового/разработанного/этапного сайта. Если ваш домен изменился, обратитесь в службу поддержки."
+
+#: admin/strings.php:1675
+msgid "Even though with 1 license you can use FIFU on unlimited sites from the same domain, the technical support is still limited to 1 site."
+msgstr "Несмотря на то, что с 1 лицензией вы можете использовать FIFU на неограниченном количестве сайтов из одного домена, техническая поддержка все равно ограничена 1 сайтом."
+
+#: admin/strings.php:1660
+msgid "You can renew your license key(s) or get more information about that <a href='https://ws.featuredimagefromurl.com/keys/' target='_blank'>here</a>."
+msgstr "Вы можете продлить свой(ваши) лицензионный ключ или получить более подробную информацию об этом <a href='https://ws.featuredimagefromurl.com/keys/' target='_blank'>здесь</a>."
+
+#: admin/strings.php:1357
+msgid "Image URL (optional)"
+msgstr "URL изображения (необязательно)"
+
+#: admin/strings.php:1354
+msgid "Next button"
+msgstr "Следующая кнопка"
+
+#: admin/strings.php:73 admin/strings.php:274
+msgid "Developers"
+msgstr "Разработчики"
+
+#: admin/strings.php:450
+msgid "FIFU Product Gallery"
+msgstr "Галерея товаров FIFU"
+
+#: admin/strings.php:309
+msgid "Save in the Media Library"
+msgstr "Сохранить в медиатеке"
+
+#: admin/strings.php:1773 admin/strings.php:1880 admin/strings.php:2065
+msgid "Upload to media library"
+msgstr "Загрузить в медиа библиотеку"
+
+#: admin/strings.php:587
+msgid "Configure FIFU via command line."
+msgstr "Настроить FIFU через командную строку."
+
+#: admin/strings.php:99
+msgid "Function"
+msgstr "Функция"
+
+#: admin/strings.php:102
+msgid "Fields"
+msgstr "Поля"
+
+#: admin/strings.php:105
+msgid "Delimiter"
+msgstr "Разделитель"
+
+#: admin/strings.php:605
+msgid "Tab"
+msgstr "Вкладка"
+
+#: admin/strings.php:608 admin/strings.php:1607
+msgid "Section"
+msgstr "Раздел"
+
+#: admin/strings.php:611
+msgid "Feature"
+msgstr "Фича"
+
+#: admin/strings.php:138 admin/strings.php:614
+msgid "Option"
+msgstr "Опция"
+
+#: admin/strings.php:617
+msgid "Command"
+msgstr "Команда"
+
+#: admin/strings.php:596
+msgid "WP-CLI"
+msgstr "WP-CLI"
+
+#: admin/strings.php:620
+msgid "e.g. (args)"
+msgstr "например (аргументы)"
+
+#: admin/strings.php:1802 admin/strings.php:1860 admin/strings.php:1921
+msgid "ISBN"
+msgstr "ISBN"
+
+#: admin/strings.php:268
+msgid "Automatic"
+msgstr "Автоматически"
+
+#: admin/strings.php:1002
+msgid "Run it for all posts"
+msgstr "Запустить для всех записей"
+
+#: admin/strings.php:312
+msgid "Auto set featured image using post title and search engine"
+msgstr "Автоматически устанавливать изображение записи, используя заголовок записи и поисковый движок"
+
+#: admin/strings.php:1330
+msgid "Show thumbnail gallery"
+msgstr "Показывать галерею миниатюр"
+
+#. Plugin Name of the plugin
+#: featured-image-from-url.php
+msgid "Featured Image from URL (FIFU)"
+msgstr "Изображение записи по URL (FIFU)"
+
+#: admin/strings.php:692
+msgid "Blocklist"
+msgstr "Черный список"
+
+#: admin/strings.php:707
+msgid "minimum height (px)"
+msgstr "мин. высота (px)"
+
+#: admin/strings.php:680 admin/strings.php:799 admin/strings.php:813
+#: admin/strings.php:845 admin/strings.php:862 admin/strings.php:882
+#: admin/strings.php:899 admin/strings.php:999
+msgid "Auto set"
+msgstr "Авто установка"
+
+#: admin/strings.php:1563
+msgid "Featured video URL"
+msgstr "URL основного видео"
+
+#: admin/strings.php:1557
+msgid "Featured image URL"
+msgstr "URL изображения записи"
+
+#: admin/strings.php:1542
+msgid "Custom fields"
+msgstr "Произвольные поля"
+
+#: admin/strings.php:1230 admin/strings.php:2023
+msgid "Product"
+msgstr "Товар"
+
+#: admin/strings.php:1233
+msgid "Product category"
+msgstr "Категория товара"
+
+#: admin/strings.php:1263
+msgid "WordPress REST API"
+msgstr "WordPress REST API"
+
+#: admin/strings.php:271
+msgid "Metadata"
+msgstr "Метаданные"
+
+#: admin/strings.php:277
+msgid "Slider"
+msgstr "Слайдер"
+
+#: admin/strings.php:2384
+msgid "Email"
+msgstr "Email"
+
+#: admin/strings.php:19 admin/strings.php:126 admin/strings.php:286
+msgid "Troubleshooting"
+msgstr "Решение проблем"
+
+#: admin/strings.php:1723 admin/strings.php:1750 admin/strings.php:1828
+#: admin/strings.php:2051 admin/strings.php:2609 admin/strings.php:2640
+msgid "Video URL"
+msgstr "URL видео"
+
+#: admin/strings.php:28 admin/strings.php:289 admin/strings.php:1663
+msgid "License key"
+msgstr "Лицензионный ключ"
+
+#: admin/strings.php:1731
+msgid "Ratio"
+msgstr "Соотношение"
+
+#: admin/strings.php:303
+msgid "Getting started"
+msgstr "Начало работы"
+
+#: admin/strings.php:306
+msgid "Reset Settings"
+msgstr "Сбросить настройки"
+
+#: admin/strings.php:1312
+msgid "Configuration"
+msgstr "Конфигурация"
+
+#: admin/strings.php:396 admin/strings.php:2603 admin/strings.php:2634
+msgid "Featured Video"
+msgstr "Рекомендуемое видео"
+
+#: admin/strings.php:399
+msgid "Video Thumbnail"
+msgstr "Миниатюра видео"
+
+#: admin/strings.php:402
+msgid "Play Button"
+msgstr "Кнопка Play"
+
+#: admin/strings.php:405
+msgid "Minimum Width"
+msgstr "Миним. ширина"
+
+#: admin/strings.php:423
+msgid "Background Video"
+msgstr "Фоновое видео"
+
+#: admin/strings.php:441
+msgid "Import"
+msgstr "Импорт"
+
+#: admin/strings.php:414
+msgid "Autoplay"
+msgstr "Автозапуск"
+
+#: admin/strings.php:1227 admin/strings.php:1669
+msgid "Documentation"
+msgstr "Документация"
+
+#: admin/strings.php:259
+msgid "Help"
+msgstr "Помощь"
+
+#: admin/strings.php:265 admin/strings.php:1023 admin/strings.php:2413
+msgid "Image"
+msgstr "Изображение"
+
+#: admin/strings.php:420
+msgid "Mute"
+msgstr "Без звука"
+
+#: admin/api.php:1329
+msgid "Private"
+msgstr "Личное"
+
+#: admin/strings.php:1706
+msgid "Remove"
+msgstr "Удалить"
+
+#: admin/strings.php:1280
+msgid "Shortcode"
+msgstr "Шорткод"
+
+#: admin/strings.php:283 admin/strings.php:1026
+msgid "Video"
+msgstr "Видео"
+
+#: admin/strings.php:1720
+msgid "Preview"
+msgstr "Предпросмотр"
+
+#: admin/strings.php:262
+msgid "Admin"
+msgstr "Администратор"
+
+#: admin/strings.php:1260 admin/strings.php:1554
+msgid "Key"
+msgstr "Ключ"
+
+#: admin/strings.php:1209
+msgid "product category"
+msgstr "категория товара"
+
+#: admin/strings.php:1589
+msgid "FAQ"
+msgstr "FAQ"
+
+#: admin/strings.php:342
+msgid "Default Featured Image"
+msgstr "Изображение записи по умолчанию"
+
+#: admin/strings.php:444
+msgid "Add-On"
+msgstr "Дополнение"
+
+#: admin/strings.php:704
+msgid "minimum width (px)"
+msgstr "мин. ширина (px)"
+
+#: admin/strings.php:1918
+msgid "List delimiter"
+msgstr "Разделитель списка"
+
+#: admin/strings.php:464
+msgid "status"
+msgstr "статус"
+
+#: admin/strings.php:1539
+msgid "Importing products..."
+msgstr "Импорт товаров ..."
+
+#: admin/strings.php:1545 admin/strings.php:1592
+msgid "CSV example"
+msgstr "Пример CSV"
+
+#: admin/strings.php:1583
+msgid "The plugin automatically adds its add-on to WP All Import."
+msgstr "Плагин авто добавляет свое дополнение к WP All Import."
+
+#: admin/strings.php:1333
+msgid "Show counter"
+msgstr "Показать счётчик"
+
+#: admin/strings.php:1761
+msgid "Image URL or Keywords"
+msgstr "URL изображения или ключевые слова"
+
+#: admin/strings.php:634
+msgid "reset settings"
+msgstr "сбросить настройки"
+
+#: admin/strings.php:1909
+msgid "Product image title + gallery titles"
+msgstr "Заголовок основного изображения + заголовки галереи"
+
+#: admin/strings.php:1906
+msgid "Product image URL + gallery URLs"
+msgstr "URL основного изображения + URL галереи"
+
+#: admin/strings.php:576 admin/strings.php:1845 admin/strings.php:2020
+msgid "Video gallery"
+msgstr "Видео галерея"
+
+#: admin/strings.php:573 admin/strings.php:1839 admin/strings.php:2017
+#: admin/strings.php:2535
+msgid "Image gallery"
+msgstr "Галерея изображений"
+
+#: admin/strings.php:1770
+msgid "Choose Sirv image"
+msgstr "Выберите изображение из Sirv"
+
+#: admin/strings.php:1767
+msgid "Add image from Sirv"
+msgstr "Добавить изображение из Sirv"
+
+#: admin/strings.php:561 admin/strings.php:1398 admin/strings.php:1739
+#: admin/strings.php:1842 admin/strings.php:1854 admin/strings.php:2008
+#: admin/strings.php:2606
+msgid "Featured video"
+msgstr "Основное видео"
+
+#: admin/strings.php:1657
+msgid "If you intend to use FIFU on multiple distinct sites, you can purchase additional license keys <a href='https://fifu.app/#price' target='_blank'>here</a>."
+msgstr "Если вы планируете использовать FIFU на нескольких различных сайтах, вы можете приобрести дополнительные лицензионные ключи <a href='https://fifu.app/#price' target='_blank'>здесь</a>."
+
+#: admin/strings.php:1432
+msgid "Hide from grid"
+msgstr "Скрыть из сетки"
+
+#: admin/strings.php:1424
+msgid "Show the video thumbnail instead of the video itself. Thumbnails are images, so they load much faster than embedded videos."
+msgstr "Показывать миниатюру видео вместо самого видео. Миниатюры - это изображения, поэтому они загружаются намного быстрее встроенных видео."
+
+#: admin/strings.php:1348
+msgid "Transition duration (in ms)"
+msgstr "Продолжительность перехода (в мс)"
+
+#: admin/strings.php:1345
+msgid "Time between each transition (in ms)"
+msgstr "Время между каждым переходом (в мс)"
+
+#: admin/strings.php:1327
+msgid "Show gallery on click"
+msgstr "Показывать галерею при щелчке"
+
+#: admin/strings.php:1318
+msgid "Pause autoplay on hover"
+msgstr "Приостановить автоматическое воспроизведение при наведении мыши"
+
+#: admin/strings.php:1266
+msgid "WooCommerce REST API"
+msgstr "WooCommerce REST API"
+
+#: admin/strings.php:1248
+msgid "Custom post type"
+msgstr "Пользовательский тип записи"
+
+#: admin/strings.php:1236
+msgid "Product variation"
+msgstr "Вариативность товара"
+
+#: admin/strings.php:1215
+msgid "product variation"
+msgstr "вариативность товара"
+
+#: admin/strings.php:1206
+msgid "Creating your first product"
+msgstr "Создание вашего первого товара"
+
+#: admin/strings.php:1200
+msgid "Endpoints"
+msgstr "Точки доступа"
+
+#: admin/strings.php:1066
+msgid "delete all your URLs now"
+msgstr "удалить все ваши URL-адреса сейчас"
+
+#: admin/strings.php:1053
+msgid "the toggle will be automatically disabled when finished"
+msgstr "переключатель будет автоматически отключен по завершении"
+
+#: admin/strings.php:1050
+msgid "Clear the Image Metadata generated by FIFU, but not the URLs. Run this function if you intend to deactivate the plugin and use only local featured images again."
+msgstr "Очистите метаданные изображения, созданные FIFU, но не URL-адреса. Запустите эту функцию, если вы планируете деактивировать плагин и снова использовать только локальные основные изображения."
+
+#: admin/strings.php:1045
+msgid "generate the missing metadata now"
+msgstr "сгенерировать отсутствующие метаданные сейчас"
+
+#: admin/strings.php:1034
+msgid "Update all your posts applying the above configuration. To repeat the process, enable the toggle again."
+msgstr "Обновите все свои записи, применяя вышеуказанную конфигурацию. Чтобы повторить процесс, снова включите переключатель."
+
+#: admin/strings.php:931
+msgid "Define the URL of an image to be displayed in case of an image not found error."
+msgstr "Укажите URL-адрес изображения, которое будет отображаться в случае ошибки \"изображение не найдено\"."
+
+#: admin/strings.php:564 admin/strings.php:1315 admin/strings.php:1848
+#: admin/strings.php:1857 admin/strings.php:1983 admin/strings.php:2011
+msgid "Featured slider"
+msgstr "Основной слайдер"
+
+#: admin/strings.php:552
+msgid "Are you a WordPress developer? Now you can easily integrate your code with FIFU using the functions below."
+msgstr "Вы разработчик WordPress? Теперь вы можете легко интегрировать свой код с FIFU, используя функции ниже."
+
+#: admin/strings.php:544
+msgid "3. Paste my address into \"Image URL\" field."
+msgstr "3. Вставьте мой адрес в поле \"URL изображения\"."
+
+#: admin/strings.php:535
+msgid "1. Add a new post"
+msgstr "1. Создайте новую заись"
+
+#: admin/strings.php:529
+msgid "Now that you have my address (also known as URL), how about making me famous?"
+msgstr "Теперь, когда у вас есть мой адрес (также известный как URL), почему бы не сделать меня знаменитым?"
+
+#: admin/strings.php:526
+msgid "Right click me!"
+msgstr "Щелкните правой кнопкой мыши по мне!"
+
+#: admin/strings.php:523
+msgid "Or just drag me and drop me here"
+msgstr "Или просто перетащите меня и бросьте сюда"
+
+#: admin/strings.php:520
+msgid "3. Paste it here:"
+msgstr "3. Вставьте его сюда:"
+
+#: admin/strings.php:517
+msgid "2. Select \"Copy image address\""
+msgstr "2. Выберите \"Копировать адрес изображения\""
+
+#: admin/strings.php:511
+msgid "Don't you believe me? So why don't you check my Internet address (also known as URL)?"
+msgstr "Вы мне не верите? Так почему бы вам не проверить мой интернет-адрес (также известный как URL)?"
+
+#: admin/strings.php:470
+msgid "A plugin isn't working with FIFU"
+msgstr "Плагин не работает с FIFU"
+
+#: admin/strings.php:467
+msgid "All images disappeared"
+msgstr "Все изображения исчезли"
+
+#: admin/strings.php:461
+msgid "with this"
+msgstr "с этим"
+
+#: admin/strings.php:458
+msgid "If you need help, refer to the troubleshooting or send an email to"
+msgstr "Если вам нужна помощь, обратитесь к руководству по устранению неполадок или отправьте электронное письмо по адресу"
+
+#: admin/strings.php:432
+msgid "Lightbox and Zoom"
+msgstr "Лайтбокс и увеличение"
+
+#: admin/strings.php:387 admin/strings.php:2631
+msgid "Featured Slider"
+msgstr "Основной слайдер"
+
+#: admin/strings.php:381
+msgid "WP / WooCommerce REST API"
+msgstr "WP / WooCommerce REST API"
+
+#: admin/strings.php:369
+msgid "Delete All URLs"
+msgstr "Удалить все URL-адреса"
+
+#: admin/strings.php:366
+msgid "Schedule Metadata Generation"
+msgstr "Запланировать создание метаданных"
+
+#: admin/strings.php:363
+msgid "Clear Metadata"
+msgstr "Очистить метаданные"
+
+#: admin/strings.php:360
+msgid "Image Metadata"
+msgstr "Метаданные изображения"
+
+#: admin/strings.php:348
+msgid "Hide Featured Media"
+msgstr "Скрыть основные медиа-файлы"
+
+#: admin/strings.php:339
+msgid "Replace Not Found Image"
+msgstr "Заменить не найденное изображение"
+
+#: admin/strings.php:532
+msgid "You just need to create a post and use me as the featured image:"
+msgstr "Вам просто нужно создать запись и использовать меня как основное изображение записи:"
+
+#: admin/strings.php:1212
+msgid "variable product"
+msgstr "вариативный товар"
+
+#: admin/strings.php:1912
+msgid "Product video URL + gallery URLs"
+msgstr "URL-адрес видео о товаре + URL-адреса галереи"
+
+#: admin/strings.php:976
+msgid "Hide the featured media (image, video, or slider) on posts but keep its visibility on the homepage."
+msgstr "Скрыть основные медиа-файлы (изображение, видео или слайдер) в записях, но сохранить их видимость на главной странице."
+
+#: admin/strings.php:936
+msgid "Define the URL of a default image to be displayed when you create or update a post without a featured image."
+msgstr "Укажите URL-адрес изображения по умолчанию, которое будет отображаться, когда вы создаете или обновляете запись без изображения записи."
+
+#: admin/strings.php:52
+msgid "Important"
+msgstr "Важно"
+
+#: admin/strings.php:55
+msgid "Requirement"
+msgstr "Обязательно"
+
+#: admin/strings.php:58
+msgid "Tip"
+msgstr "Совет"
+
+#: admin/strings.php:61
+msgid "Example"
+msgstr "Пример"
+
+#: admin/strings.php:64 admin/strings.php:1734
+msgid "e.g.:"
+msgstr "напр.: |"
+
+#: admin/strings.php:67
+msgid "Result"
+msgstr "Результат"
+
+#: admin/strings.php:78
+msgid "color"
+msgstr "цвет"
+
+#: admin/strings.php:84
+msgid "inline"
+msgstr "inline"
+
+#: admin/strings.php:87
+msgid "lightbox"
+msgstr "lightbox"
+
+#: admin/strings.php:90
+msgid "z-index"
+msgstr "z-index"
+
+#: admin/strings.php:1717 admin/strings.php:1753 admin/strings.php:1785
+msgid "OK"
+msgstr "OK"
+
+#: admin/strings.php:44
+msgid "Submit"
+msgstr "Отправить"
+
+#: admin/strings.php:81
+msgid "mode"
+msgstr "режим"
+
+#: admin/strings.php:96
+msgid "zoom"
+msgstr "масштаб"
+
+#: admin/strings.php:144
+msgid "Width"
+msgstr "Ширина"
+
+#: admin/strings.php:567 admin/strings.php:1836 admin/strings.php:2532
+msgid "Product image"
+msgstr "Изображение товара"
+
+#: admin/strings.php:541 admin/strings.php:558 admin/strings.php:1742
+#: admin/strings.php:1851 admin/strings.php:2005 admin/strings.php:2431
+#: admin/strings.php:2594 admin/strings.php:2669 admin/strings.php:2737
+msgid "Featured image"
+msgstr "Изображение записи"
+
+#: admin/strings.php:13 admin/strings.php:1958 admin/strings.php:2558
+#: admin/strings.php:2728
+msgid "Settings"
+msgstr "Настройки"
+
+#: admin/strings.php:22 admin/strings.php:123
+msgid "Status"
+msgstr "Статус"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: featured-image-from-url.php
+msgid "https://fifu.app/"
+msgstr "https://fifu.app/"
+
+#. Author of the plugin
+#: featured-image-from-url.php
+msgid "fifu.app"
+msgstr "fifu.app"
+
+#: admin/strings.php:1897
+msgid "Featured image (URL)"
+msgstr "Изображение записи (URL)"
+
+#: admin/strings.php:1560 admin/strings.php:1900
+msgid "Featured image title"
+msgstr "Заголовок изображения записи"
+
+#: admin/strings.php:951 admin/strings.php:1714 admin/strings.php:1782
+#: admin/strings.php:1825 admin/strings.php:2048 admin/strings.php:2093
+#: admin/strings.php:2445 admin/strings.php:2539 admin/strings.php:2597
+#: admin/strings.php:2637 admin/strings.php:2672 admin/strings.php:2731
+msgid "Image URL"
+msgstr "URL изображения"
+
+#: admin/strings.php:36 admin/strings.php:254
+msgid "Please wait a few seconds..."
+msgstr "Подождите несколько секунд..."
+
+#: admin/strings.php:1915
+msgid "Featured slider (URLs)"
+msgstr "Основной слайдер (URL-адреса)"
+
+#: admin/strings.php:1903
+msgid "Featured video (URL)"
+msgstr "Основное видео (URL-адрес)"

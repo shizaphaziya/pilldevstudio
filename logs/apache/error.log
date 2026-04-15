@@ -1,0 +1,35 @@
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::121e:97aa:d8e5:311. Set the 'ServerName' directive globally to suppress this message
+[Wed Apr 08 21:58:35.848401 2026] [mpm_winnt:notice] [pid 9712:tid 884] AH00455: Apache/2.4.43 (Win32) mod_fcgid/2.3.9a configured -- resuming normal operations
+[Wed Apr 08 21:58:35.849629 2026] [mpm_winnt:notice] [pid 9712:tid 884] AH00456: Server built: Apr 21 2020 13:46:54
+[Wed Apr 08 21:58:35.849629 2026] [core:notice] [pid 9712:tid 884] AH00094: Command line: 'C:\\Users\\ineed\\AppData\\Roaming\\Local\\lightning-services\\apache-2.4.43+11\\bin\\win32\\bin\\httpd.exe -d C:/Users/ineed/AppData/Roaming/Local/lightning-services/apache-2.4.43+11/bin/win32 -D FOREGROUND -f C:\\Users\\ineed\\AppData\\Roaming\\Local\\run\\Er1HmxmVq\\conf\\apache\\apache2.conf'
+[Wed Apr 08 21:58:35.851133 2026] [mpm_winnt:notice] [pid 9712:tid 884] AH00418: Parent: Created child process 3648
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::121e:97aa:d8e5:311. Set the 'ServerName' directive globally to suppress this message
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::121e:97aa:d8e5:311. Set the 'ServerName' directive globally to suppress this message
+[Wed Apr 08 21:58:36.403869 2026] [mpm_winnt:notice] [pid 3648:tid 864] AH00354: Child: Starting 64 worker threads.
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::121e:97aa:d8e5:311. Set the 'ServerName' directive globally to suppress this message
+[Fri Apr 10 11:06:08.430494 2026] [core:warn] [pid 8548:tid 680] AH00098: pid file C:/Users/ineed/AppData/Roaming/Local/run/Er1HmxmVq/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Fri Apr 10 11:06:08.433497 2026] [mpm_winnt:notice] [pid 8548:tid 680] AH00455: Apache/2.4.43 (Win32) mod_fcgid/2.3.9a configured -- resuming normal operations
+[Fri Apr 10 11:06:08.433497 2026] [mpm_winnt:notice] [pid 8548:tid 680] AH00456: Server built: Apr 21 2020 13:46:54
+[Fri Apr 10 11:06:08.433497 2026] [core:notice] [pid 8548:tid 680] AH00094: Command line: 'C:\\Users\\ineed\\AppData\\Roaming\\Local\\lightning-services\\apache-2.4.43+11\\bin\\win32\\bin\\httpd.exe -d C:/Users/ineed/AppData/Roaming/Local/lightning-services/apache-2.4.43+11/bin/win32 -D FOREGROUND -f C:\\Users\\ineed\\AppData\\Roaming\\Local\\run\\Er1HmxmVq\\conf\\apache\\apache2.conf'
+[Fri Apr 10 11:06:08.436499 2026] [mpm_winnt:notice] [pid 8548:tid 680] AH00418: Parent: Created child process 7704
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::121e:97aa:d8e5:311. Set the 'ServerName' directive globally to suppress this message
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::121e:97aa:d8e5:311. Set the 'ServerName' directive globally to suppress this message
+[Fri Apr 10 11:06:09.054564 2026] [mpm_winnt:notice] [pid 7704:tid 880] AH00354: Child: Starting 64 worker threads.
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::121e:97aa:d8e5:311. Set the 'ServerName' directive globally to suppress this message
+[Tue Apr 14 15:47:57.811392 2026] [core:warn] [pid 11168:tid 680] AH00098: pid file C:/Users/ineed/AppData/Roaming/Local/run/Er1HmxmVq/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Tue Apr 14 15:47:57.813904 2026] [mpm_winnt:notice] [pid 11168:tid 680] AH00455: Apache/2.4.43 (Win32) mod_fcgid/2.3.9a configured -- resuming normal operations
+[Tue Apr 14 15:47:57.813904 2026] [mpm_winnt:notice] [pid 11168:tid 680] AH00456: Server built: Apr 21 2020 13:46:54
+[Tue Apr 14 15:47:57.813904 2026] [core:notice] [pid 11168:tid 680] AH00094: Command line: 'C:\\Users\\ineed\\AppData\\Roaming\\Local\\lightning-services\\apache-2.4.43+11\\bin\\win32\\bin\\httpd.exe -d C:/Users/ineed/AppData/Roaming/Local/lightning-services/apache-2.4.43+11/bin/win32 -D FOREGROUND -f C:\\Users\\ineed\\AppData\\Roaming\\Local\\run\\Er1HmxmVq\\conf\\apache\\apache2.conf'
+[Tue Apr 14 15:47:57.817762 2026] [mpm_winnt:notice] [pid 11168:tid 680] AH00418: Parent: Created child process 2092
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::121e:97aa:d8e5:311. Set the 'ServerName' directive globally to suppress this message
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::121e:97aa:d8e5:311. Set the 'ServerName' directive globally to suppress this message
+[Tue Apr 14 15:47:58.442125 2026] [mpm_winnt:notice] [pid 2092:tid 892] AH00354: Child: Starting 64 worker threads.
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::121e:97aa:d8e5:311. Set the 'ServerName' directive globally to suppress this message
+[Thu Apr 16 01:40:29.692155 2026] [core:warn] [pid 11212:tid 752] AH00098: pid file C:/Users/ineed/AppData/Roaming/Local/run/Er1HmxmVq/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Apr 16 01:40:29.696673 2026] [mpm_winnt:notice] [pid 11212:tid 752] AH00455: Apache/2.4.43 (Win32) mod_fcgid/2.3.9a configured -- resuming normal operations
+[Thu Apr 16 01:40:29.696673 2026] [mpm_winnt:notice] [pid 11212:tid 752] AH00456: Server built: Apr 21 2020 13:46:54
+[Thu Apr 16 01:40:29.696673 2026] [core:notice] [pid 11212:tid 752] AH00094: Command line: 'C:\\Users\\ineed\\AppData\\Roaming\\Local\\lightning-services\\apache-2.4.43+11\\bin\\win32\\bin\\httpd.exe -d C:/Users/ineed/AppData/Roaming/Local/lightning-services/apache-2.4.43+11/bin/win32 -D FOREGROUND -f C:\\Users\\ineed\\AppData\\Roaming\\Local\\run\\Er1HmxmVq\\conf\\apache\\apache2.conf'
+[Thu Apr 16 01:40:29.703206 2026] [mpm_winnt:notice] [pid 11212:tid 752] AH00418: Parent: Created child process 11340
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::121e:97aa:d8e5:311. Set the 'ServerName' directive globally to suppress this message
+AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::121e:97aa:d8e5:311. Set the 'ServerName' directive globally to suppress this message
+[Thu Apr 16 01:40:30.846509 2026] [mpm_winnt:notice] [pid 11340:tid 912] AH00354: Child: Starting 64 worker threads.
