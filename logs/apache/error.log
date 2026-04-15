@@ -33,3 +33,4 @@ AH00558: httpd.exe: Could not reliably determine the server's fully qualified do
 AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::121e:97aa:d8e5:311. Set the 'ServerName' directive globally to suppress this message
 AH00558: httpd.exe: Could not reliably determine the server's fully qualified domain name, using fe80::121e:97aa:d8e5:311. Set the 'ServerName' directive globally to suppress this message
 [Thu Apr 16 01:40:30.846509 2026] [mpm_winnt:notice] [pid 11340:tid 912] AH00354: Child: Starting 64 worker threads.
+[Thu Apr 16 01:42:29.061737 2026] [fcgid:warn] [pid 11340:tid 864] mod_fcgid: cleanup zombie process 17236
